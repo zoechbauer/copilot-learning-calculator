@@ -62,12 +62,8 @@ calculator/
 │   └── prompts/
 │       └── plan-calculatorTestPlan.prompt.md
 ├── docs/
-│   ├── Test-Plan.md                 # 158-test comprehensive plan
-│   ├── TODOS-Testing.md             # Test implementation checklist
-│   ├── Migration-Plan-TypeScript.md # TypeScript migration strategy
-│   ├── TODOS-TypeScript-Migration.md
-│   ├── How-to-avoid-Copilot-Premium-Requests.md
-│   └── Copilot Coding Agent.md      # Autonomous agent guide
+│   ├── README.md                    # index of documents
+│   └── .....
 ├── src/
 │   ├── index.html                   # Calculator UI
 │   ├── script.js                    # Core logic (to migrate to TS)
@@ -228,13 +224,7 @@ The project uses [`copilot-instructions.md`](.github/copilot-instructions.md) to
 
 ## 📖 Documentation
 
-All documentation lives in [`docs/`](docs/):
-
-- **[Test-Plan.md](docs/Test-Plan.md)** - Comprehensive 158-test strategy
-- **[TODOS-Testing.md](docs/TODOS-Testing.md)** - Test implementation checklist
-- **[Migration-Plan-TypeScript.md](docs/Migration-Plan-TypeScript.md)** - TypeScript migration guide
-- **[TODOS-TypeScript-Migration.md](docs/TODOS-TypeScript-Migration.md)** - Migration task checklist
-- **[Copilot Coding Agent.md](docs/Copilot%20Coding%20Agent.md)** - Autonomous AI developer guide
+- [documentation index](./docs/README.md)
 
 ## 🎓 What You'll Learn
 
@@ -286,6 +276,3 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Remember**: The calculator is just the vehicle. The real project is mastering GitHub Copilot! 🚀
 
----
-
-_Last Updated: November 9, 2025_
