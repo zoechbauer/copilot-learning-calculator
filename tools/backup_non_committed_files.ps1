@@ -13,6 +13,12 @@ foreach ($folder in $foldersToBackup) {
     $srcFolder = Join-Path $source $folder
     $destFolder = Join-Path $backup $folder
 
+    # Ensure destination directory exists for files in subfolders
+    $destDir = Split-Path $destItem -Parent
+    if (!(Test-Path $destDir)) {
+        New-Item -ItemType Directory -Path $destDir -Force | Out-Null
+    }
+
     if (Test-Path $srcFolder) {
         Copy-Item -Path $srcFolder -Destination $destFolder -Recurse -Force
     }

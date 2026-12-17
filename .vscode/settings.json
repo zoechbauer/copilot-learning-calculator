@@ -1,4 +1,8 @@
 {
   "liveServer.settings.root": "/src",
-  "liveServer.settings.port": 5500
+  "liveServer.settings.port": 5500,
+  "sonarlint.connectedMode.project": {
+    "connectionId": "z-control apps",
+    "projectKey": "zoechbauer_copilot-learning-calculator"
+  }
 }
